@@ -1,0 +1,530 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computación e Informática</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f7fb;
+            color: #263746;
+            line-height: 1.6;
+        }
+
+        /* ENCABEZADO */
+        header {
+            background: #123b63;
+            color: white;
+            padding: 20px 7%;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+        }
+
+        nav a:hover {
+            color: #a9dcff;
+        }
+
+        /* PORTADA */
+        .hero {
+            background: linear-gradient(135deg, #123b63, #1769aa);
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 750px;
+            margin: auto;
+            font-size: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #1769aa;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 7px;
+            text-decoration: none;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .hero .button {
+            background: white;
+            color: #123b63;
+        }
+
+        .button:hover {
+            opacity: 0.85;
+        }
+
+        /* CONTENIDO */
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        section {
+            margin-bottom: 45px;
+        }
+
+        h2 {
+            color: #123b63;
+            font-size: 28px;
+            margin-bottom: 18px;
+        }
+
+        p {
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        .panel {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px #123b6312;
+        }
+
+        /* IMÁGENES */
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .image-card {
+            background: white;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px #123b6318;
+        }
+
+        .image-card img {
+            width: 100%;
+            height: 290px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .image-card .text {
+            padding: 20px;
+        }
+
+        .image-card h3 {
+            color: #123b63;
+            margin-bottom: 10px;
+        }
+
+        /* TARJETAS */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 22px;
+            border-radius: 10px;
+            border-top: 5px solid #1769aa;
+            box-shadow: 0 4px 12px #123b6310;
+        }
+
+        .card h3 {
+            color: #123b63;
+            margin-bottom: 10px;
+        }
+
+        /* PDF */
+        .pdf-panel {
+            background: #e5f2ff;
+            text-align: center;
+            padding: 35px;
+            border-radius: 10px;
+        }
+
+        .pdf-panel p {
+            text-align: center;
+        }
+
+        /* PIE DE PÁGINA */
+        footer {
+            background: #123b63;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 760px) {
+            .image-grid,
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 8px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .image-card img {
+                height: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <div class="nav">
+            <div class="logo">
+                💻 COMPUTACIÓN E INFORMÁTICA
+            </div>
+
+            <nav>
+                <a href="#inicio">Inicio</a>
+                <a href="#infraestructura">Infraestructura</a>
+                <a href="#areas">Áreas</a>
+                <a href="#seguridad">Seguridad</a>
+                <a href="#documento">PDF</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- PORTADA -->
+    <div class="hero" id="inicio">
+        <h1>Computación e Informática</h1>
+
+        <p>
+            La tecnología permite procesar información, conectar dispositivos,
+            desarrollar aplicaciones y mejorar las actividades cotidianas.
+            Conoce la importancia de la informática en el mundo actual.
+        </p>
+
+        <a class="button" href="#contenido">
+            Explorar contenido
+        </a>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main id="contenido">
+
+        <!-- INTRODUCCIÓN -->
+        <section class="panel">
+            <h2>Introducción</h2>
+
+            <p>
+                La computación e informática comprende el estudio y uso de
+                computadoras, programas y sistemas para procesar, almacenar
+                y administrar información. Actualmente, está presente en
+                la educación, las empresas, la comunicación y muchos otros sectores.
+            </p>
+
+            <p>
+                Gracias a las soluciones informáticas es posible automatizar
+                tareas, compartir datos, mantener registros organizados y
+                desarrollar servicios digitales. También es importante conocer
+                su funcionamiento y aplicar buenas prácticas de seguridad.
+            </p>
+
+            <p>
+                La informática permite desarrollar soluciones tecnológicas
+                para diferentes necesidades, almacenar información de manera
+                segura y mejorar la comunicación entre usuarios y organizaciones.
+            </p>
+        </section>
+
+        <!-- INFRAESTRUCTURA -->
+        <section id="infraestructura">
+            <h2>Infraestructura tecnológica y redes</h2>
+
+            <p>
+                La infraestructura tecnológica reúne los equipos y recursos
+                que hacen posible el funcionamiento de los sistemas informáticos.
+                Incluye computadoras, servidores, dispositivos de almacenamiento,
+                routers, switches y cableado. Estos componentes trabajan en
+                conjunto para que los equipos se comuniquen y compartan recursos.
+            </p>
+
+            <p>
+                Los servidores permiten almacenar información y brindar
+                servicios a diferentes usuarios. Las redes informáticas
+                facilitan la comunicación entre dispositivos y el acceso
+                a recursos compartidos.
+            </p>
+
+            <div class="image-grid">
+
+                <!-- PRIMERA IMAGEN -->
+                <article class="image-card">
+
+                    <img src="imagenes/servidores.webp"
+                         alt="Técnico informático trabajando con servidores">
+
+                    <div class="text">
+                        <h3>Administración de servidores</h3>
+
+                        <p>
+                            Los especialistas supervisan los equipos,
+                            revisan las conexiones, realizan mantenimiento
+                            y solucionan fallas para mantener disponibles
+                            los servicios tecnológicos.
+                        </p>
+
+                        <p>
+                            El orden del cableado y la revisión periódica
+                            de los equipos ayudan a mejorar el funcionamiento
+                            de las redes y prevenir problemas.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- SEGUNDA IMAGEN -->
+                <article class="image-card">
+
+                    <img src="imagenes/servicios-digitales.webp"
+                         alt="Dispositivos y servicios digitales conectados">
+
+                    <div class="text">
+                        <h3>Aplicaciones y servicios digitales</h3>
+
+                        <p>
+                            Las aplicaciones informáticas permiten realizar
+                            distintas tareas desde computadoras, teléfonos
+                            y tabletas.
+                        </p>
+
+                        <p>
+                            Estas herramientas facilitan la comunicación,
+                            las compras, el estudio, el trabajo, la gestión
+                            de información y el acceso a plataformas
+                            digitales desde diferentes lugares.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ÁREAS DE INFORMÁTICA -->
+        <section id="areas">
+            <h2>Áreas principales de la informática</h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <h3>Desarrollo de software</h3>
+
+                    <p>
+                        Consiste en diseñar, programar, probar y mantener
+                        aplicaciones que solucionan necesidades de los usuarios.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Administración de redes</h3>
+
+                    <p>
+                        Se encarga de configurar y supervisar la comunicación
+                        entre equipos, gestionar conexiones y resolver
+                        problemas de conectividad.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Bases de datos</h3>
+
+                    <p>
+                        Permiten almacenar, organizar, consultar y actualizar
+                        información de forma estructurada y segura.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Soporte técnico</h3>
+
+                    <p>
+                        Incluye la instalación, configuración, mantenimiento
+                        y reparación de computadoras, dispositivos y programas.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Seguridad informática</h3>
+
+                    <p>
+                        Busca proteger los sistemas y la información frente
+                        a amenazas, pérdidas, daños o accesos no autorizados.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Computación en la nube</h3>
+
+                    <p>
+                        Permite utilizar recursos como almacenamiento,
+                        aplicaciones y servidores a través de internet,
+                        facilitando el acceso desde distintos dispositivos.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SEGURIDAD -->
+        <section id="seguridad" class="panel">
+
+            <h2>Importancia de la seguridad informática</h2>
+
+            <p>
+                La seguridad informática ayuda a proteger la información
+                personal y empresarial. Algunas medidas básicas son utilizar
+                contraseñas seguras, instalar actualizaciones, realizar copias
+                de respaldo y evitar abrir enlaces o archivos sospechosos.
+            </p>
+
+            <p>
+                También es importante respetar la privacidad, utilizar
+                programas confiables y reportar problemas de seguridad.
+                La protección de los sistemas es una responsabilidad compartida
+                entre quienes administran la tecnología y quienes la utilizan.
+            </p>
+
+            <p>
+                Estas medidas permiten reducir los riesgos de pérdida
+                de información y mejorar la confiabilidad de los sistemas.
+            </p>
+
+        </section>
+
+        <!-- IMPORTANCIA -->
+        <section class="panel">
+
+            <h2>Importancia de la computación e informática</h2>
+
+            <p>
+                La computación e informática cumple un papel fundamental
+                en la sociedad actual, ya que permite gestionar información,
+                conectar personas y mejorar numerosos procesos.
+            </p>
+
+            <p>
+                Su aplicación ayuda a reducir el tiempo empleado en diferentes
+                actividades, facilita la comunicación y permite desarrollar
+                herramientas que responden a necesidades personales,
+                educativas y empresariales.
+            </p>
+
+            <p>
+                Aprender informática es importante para comprender el
+                funcionamiento de la tecnología, desarrollar habilidades
+                digitales y utilizar los recursos tecnológicos de manera
+                responsable.
+            </p>
+
+        </section>
+
+        <!-- CONCLUSIÓN -->
+        <section class="panel">
+
+            <h2>Conclusión</h2>
+
+            <p>
+                La computación e informática cumple un papel fundamental
+                en el mundo moderno. Permite procesar datos, almacenar
+                información, desarrollar aplicaciones y conectar diferentes
+                dispositivos.
+            </p>
+
+            <p>
+                Sus áreas de trabajo abarcan desde el desarrollo de software
+                hasta la administración de redes y la protección de datos.
+                Conocer sus conceptos y aplicar buenas prácticas contribuye
+                a utilizar la tecnología de forma eficiente y confiable.
+            </p>
+
+        </section>
+
+        <!-- DOCUMENTO PDF -->
+        <section id="documento">
+
+            <div class="pdf-panel">
+
+                <h2>Documento PDF ampliado</h2>
+
+                <p>
+                    Haz clic en el botón para abrir el PDF ampliado
+                    en otra pestaña del navegador.
+                </p>
+
+                <!-- ANCLAJE AL PDF -->
+                <a class="button"
+                   href="Computacion_e_Informatica_Ampliado.pdf"
+                   target="_blank">
+                    📄 Ver PDF ampliado
+                </a>
+
+                <!-- DESCARGAR PDF -->
+                <a class="button"
+                   href="Computacion_e_Informatica_Ampliado.pdf"
+                   download>
+                    ⬇ Descargar PDF
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>Computación e Informática</p>
+        <p>Página web educativa sobre tecnología y servicios digitales</p>
+    </footer>
+
+</body>
+</html>
